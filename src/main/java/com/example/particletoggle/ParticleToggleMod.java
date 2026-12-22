@@ -34,8 +34,8 @@ public class ParticleToggleMod implements ClientModInitializer {
         while (toggleKey.consumeClick()) {
             particlesOff = !particlesOff;
             if (mc.player != null) {
-                mc.player.displayClientMessage(
-                    Component.literal("Particles: " + (particlesOff ? "OFF" : "ON")), true);
+                mc.player.sendOverlayMessage(
+                    Component.literal("Particles: " + (particlesOff ? "OFF" : "ON")));
             }
         }
 
